@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uforo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="nav-left">
+    <img src="./images/logo.png" class="logo">
+    <span id="siteName">Uforo</span>
+    <input id="searchInput" placeholder="Search">
+  </div>
+
+  <nav class="nav-links" id="navLinks">
+    <button data-page="home">Home</button>
+    <button data-page="news">News</button>
+    <button data-page="launches">Launches</button>
+    <button data-page="blogs">Blogs</button>
+    <button data-page="recent">Recently Published</button>
+    <button data-page="archive">Archive</button>
+  </nav>
+
+  <div class="hamburger" id="hamburger">☰</div>
+</header>
+
+<main class="page">
+  <div id="content"></div>
+</main>
+
+<footer class="footer">
+  <div class="footer-content">
+    <div class="footer-logo">
+      <img src="./images/logo.png" class="logo-footer">
+      <span>Uforo</span>
+    </div>
+    <div class="footer-links">
+      <button data-page="home">Home</button>
+      <button data-page="news">News</button>
+      <button data-page="launches">Launches</button>
+      <button data-page="blogs">Blogs</button>
+      <button data-page="recent">Recently Published</button>
+      <button data-page="archive">Archive</button>
+    </div>
+    <div class="footer-social">
+      <a href="https://www.facebook.com/NASA/" target="_blank"><img src="./images/facebook.png" class="social-icon"></a>
+      <a href="https://twitter.com/NASA" target="_blank"><img src="./images/twitter.png" class="social-icon"></a>
+      <a href="https://www.instagram.com/nasa/" target="_blank"><img src="./images/instagram.png" class="social-icon"></a>
+    </div>
+    <div class="footer-copy">&copy; 2026 Uforo. All rights reserved.</div>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
